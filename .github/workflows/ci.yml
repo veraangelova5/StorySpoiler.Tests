@@ -21,10 +21,10 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore packages
-        run: dotnet restore StorySpoiler.slnx
+        run: dotnet restore StorySpoiler.Tests.csproj
 
       - name: Build solution
-        run: dotnet build StorySpoiler.slnx --configuration Release --no-restore
+        run: dotnet build StorySpoiler.Tests.csproj --configuration Release --no-restore
 
       - name: Run tests
-        run: dotnet test StorySpoiler.slnx --configuration Release --no-build
+        run: dotnet test StorySpoiler.Tests.csproj --configuration Release --no-build
